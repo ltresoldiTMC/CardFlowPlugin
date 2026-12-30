@@ -14,9 +14,10 @@ il manuale.
   repository, e non citano mai `.work`: né codici né percorsi.
 - **Quattro blocchi.** `knowledge/` tiene il materiale che arriva da fuori: documenti di altri, risorse, analisi.
   `development/` ha una cartella per branch con la spec, il backlog e al massimo una card in corso. `control/` tiene il
-  diario, i punti aperti e le migliorie; `deploy/` gli handover e le consegne. Si leggono sempre `knowledge/`, i
-  documenti del repository e la cartella del branch attivo; `control/` e `deploy/` solo alle chiusure, al rilascio,
-  per l'avanzamento o se l'operatore lo chiede.
+  diario, i punti aperti e le migliorie; `deploy/` gli handover e le consegne. `knowledge/`, i documenti del
+  repository e la cartella del branch attivo si leggono se servono, partendo da ciò che il ticket o la domanda
+  toccano: si cerca con Grep e si legge la sezione, non il file intero. `control/` e `deploy/` solo alle chiusure, al
+  rilascio, per l'avanzamento o se l'operatore lo chiede.
 - **Si scrive alla chiusura.** Durante i ticket quello che emerge resta nella card. Documenti del repository, registri
   e conoscenza si scrivono a `/cardflow:card-done`, `/cardflow:branch-close`, `/cardflow:branch-drop`,
   `/cardflow:release` e con `/cardflow:journal`, chiedendo prima di ogni voce; fuori da questi, solo se l'operatore
