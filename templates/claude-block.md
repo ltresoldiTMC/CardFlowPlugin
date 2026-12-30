@@ -31,7 +31,8 @@ il manuale.
 - **Commit.** L'agente non committa mai, anche se una skill glielo chiede. Se serve un commit lo dice e propone
   una riga Conventional Commits in inglese, senza corpo né `Co-Authored-By` o altre attribuzioni; l'operatore
   committa e lo dice.
-- **Codice.** Un commento non cita mai codici di punti aperti, migliorie, card o ticket: dice per esteso il motivo.
+- **Codice.** Un commento non cita mai codici di punti aperti, migliorie, card o ticket: dice il motivo in una o due
+  frasi.
 - **Git.** cardflow non crea branch, non fa merge, non crea tag e non committa: avvisa quando il branch attivo non è
   quello della card, controlla in sola lettura che un branch sia unito prima di chiuderlo, e al rilascio propone il
   comando del tag.

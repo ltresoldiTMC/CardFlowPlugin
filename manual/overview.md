@@ -151,7 +151,7 @@ repository, sul branch su cui si lavora, e git li porta con il codice al merge. 
 - **Si scrivono come li scriverebbe una persona del team**: chiari, brevi, senza frasi fatte, nella lingua e con le
   convenzioni del repository, etichette comprese. La lingua sta nel blocco cardflow del `CLAUDE.md`.
 - **Non citano mai `.work`**: niente codici di punti aperti o migliorie, niente Id di card, niente percorsi. Il motivo
-  si scrive per esteso, come in un commento del codice.
+  si scrive in poche frasi, comprensibili senza altri documenti.
 - **Una voce è un titolo `##`** seguito da poche righe. Decisioni, vincoli e termini si citano per titolo.
 - **Nessuno storico.** Una voce superata si riscrive al suo posto, una che non vale più si cancella. La storia la
   tiene git.
@@ -594,7 +594,7 @@ Il test: **il documento sopravvive alla chiusura della card?** Se sì, è finale
 - **Un documento scritto da altri non si modifica, ovunque stia.**
 - **`notes/` non fa fede e non si cita.**
 - **Il codice non cita codici.** Un commento non nomina mai un punto aperto, una miglioria, una card o un ticket: dice
-  per esteso il motivo. Lo stesso vale per i documenti del repository.
+  il motivo in una o due frasi. Lo stesso divieto vale per i documenti del repository.
 
 ## Requisiti
 

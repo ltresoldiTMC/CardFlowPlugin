@@ -56,8 +56,8 @@ cliente che arriva mentre si lavora si registra con `/cardflow:journal`.
 
 Si scrivono come li scriverebbe una persona del team: chiari, brevi, senza frasi fatte, nella lingua e con le
 convenzioni del repository, etichette comprese. Non citano mai `.work`: niente codici di punti aperti o migliorie,
-niente Id di card, niente percorsi. Il motivo si scrive per esteso, come in un commento del codice. Decisioni, vincoli
-e termini si citano per titolo.
+niente Id di card, niente percorsi. Il motivo si scrive in poche frasi, comprensibili senza altri documenti. Decisioni,
+vincoli e termini si citano per titolo.
 
 Una voce è un titolo `##` seguito da poche righe. Una voce superata si riscrive al suo posto: una decisione superata
 porta la scelta vecchia fra quelle scartate, con il motivo per cui era sbagliata; un vincolo cambiato o un termine che
@@ -132,8 +132,8 @@ non usa, o c'è una lacuna da annotare nella card.
 
 ## Nel codice il vocabolario sì, i codici no
 
-Un commento non cita mai un punto aperto, una miglioria, una card o un ticket per codice: dice per esteso il motivo,
-la trappola o il vincolo, per chi legge il codice senza accesso a `.work/`.
+Un commento non cita mai un punto aperto, una miglioria, una card o un ticket per codice: dice in una o due frasi il
+motivo, la trappola o il vincolo, per chi legge il codice senza accesso a `.work/`.
 
 ## Segnala i conflitti
 
